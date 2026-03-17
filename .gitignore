@@ -1,0 +1,4 @@
+buffers/
+backups/
+undo/
+*.log
